@@ -1,14 +1,14 @@
 {
   "active": false,
-  "signal_date": "2026-11-27T00:00:00",
+  "signal_date": "2026-11-30T00:00:00",
   "universe_n": 1545,
-  "coarse_reversal_count": 10,
-  "reversal_rate_pct": 0.647,
+  "coarse_reversal_count": 0,
+  "reversal_rate_pct": 0.0,
   "reversal_rate_threshold_pct": 1.0,
-  "topix_return_pct": 1.728,
+  "topix_return_pct": 1.663,
   "topix_return_threshold_pct": 3.0,
-  "topix_low": 3770.6,
-  "topix_prev_low": 3741.16,
+  "topix_low": 3851.31,
+  "topix_prev_low": 3770.6,
   "topix_low_up": true,
   "market_conditions": {
     "reversal_rate_ok": false,
@@ -39,9 +39,9 @@
     "pinch_date": null,
     "business_days_since_selling": null,
     "confirmed_after_business_days": null,
-    "updated_through": "2026-11-27",
+    "updated_through": "2026-11-30",
     "max_wait_business_days": 30,
     "label": "待機中"
   },
-  "generated_at": "2026-11-27T07:17:39"
+  "generated_at": "2026-11-30T07:16:04"
 }
