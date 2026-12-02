@@ -319,7 +319,7 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_16d_pct": null,
-      "mfe_16d_pct": 5.71,
+      "mfe_16d_pct": 6.525,
       "mae_16d_pct": -1.033,
       "exit_date": null,
       "exit_price": null,
@@ -373,7 +373,7 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_16d_pct": null,
-      "mfe_16d_pct": 2.276,
+      "mfe_16d_pct": 3.446,
       "mae_16d_pct": -0.163,
       "exit_date": null,
       "exit_price": null,
@@ -400,12 +400,12 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_16d_pct": null,
-      "mfe_16d_pct": 2.276,
+      "mfe_16d_pct": 3.446,
       "mae_16d_pct": -0.163,
       "exit_date": null,
       "exit_price": null,
       "exit_pnl_pct": null
     }
   ],
-  "updated_at": "2026-12-01"
+  "updated_at": "2026-12-02"
 }
