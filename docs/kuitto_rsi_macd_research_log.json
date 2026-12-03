@@ -180,7 +180,7 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_15d_pct": null,
-      "mfe_15d_pct": 1.143,
+      "mfe_15d_pct": 3.857,
       "mae_15d_pct": -2.667
     },
     {
@@ -206,9 +206,9 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_15d_pct": null,
-      "mfe_15d_pct": 1.987,
+      "mfe_15d_pct": 2.555,
       "mae_15d_pct": -1.622
     }
   ],
-  "updated_through": "2026-12-02"
+  "updated_through": "2026-12-03"
 }
