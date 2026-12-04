@@ -177,10 +177,10 @@
       "entry_date": "2026-11-30",
       "entry_open": 2100.0,
       "next_open_gap_pct": 1.107,
-      "return_5d_pct": null,
+      "return_5d_pct": 1.524,
       "return_10d_pct": null,
       "return_15d_pct": null,
-      "mfe_15d_pct": 3.857,
+      "mfe_15d_pct": 3.952,
       "mae_15d_pct": -2.667
     },
     {
@@ -203,12 +203,12 @@
       "entry_date": "2026-11-30",
       "entry_open": 2466.0,
       "next_open_gap_pct": 0.407,
-      "return_5d_pct": null,
+      "return_5d_pct": 1.379,
       "return_10d_pct": null,
       "return_15d_pct": null,
       "mfe_15d_pct": 2.555,
       "mae_15d_pct": -1.622
     }
   ],
-  "updated_through": "2026-12-03"
+  "updated_through": "2026-12-04"
 }
