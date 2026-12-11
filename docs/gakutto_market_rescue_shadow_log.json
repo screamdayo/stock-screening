@@ -462,7 +462,47 @@
           "trade_return_pct": -84.193
         }
       }
+    },
+    {
+      "code": "3774",
+      "name": "インターネットイニシアティブ",
+      "buy_date": "2026-09-11",
+      "buy_price": 3280.0,
+      "signal_date": "2026-12-11",
+      "signal_close": 4128.0,
+      "hold_days_at_signal": 60,
+      "reason": "strict_gakutto",
+      "production_action": "翌営業日始値で売却",
+      "topix_return_pct": -2.962,
+      "decline_pct": 86.667,
+      "declines": 1339,
+      "comparable": 1545,
+      "condition_hit": true,
+      "normal_exit_date": null,
+      "normal_exit_open": null,
+      "normal_exit_trade_return_pct": null,
+      "shadow_delays": {}
+    },
+    {
+      "code": "4733",
+      "name": "オービックビジネスコンサルタント",
+      "buy_date": "2026-10-07",
+      "buy_price": 8345.0,
+      "signal_date": "2026-12-11",
+      "signal_close": 10415.0,
+      "hold_days_at_signal": 45,
+      "reason": "strict_gakutto",
+      "production_action": "翌営業日始値で売却",
+      "topix_return_pct": -2.962,
+      "decline_pct": 86.667,
+      "declines": 1339,
+      "comparable": 1545,
+      "condition_hit": true,
+      "normal_exit_date": null,
+      "normal_exit_open": null,
+      "normal_exit_trade_return_pct": null,
+      "shadow_delays": {}
     }
   ],
-  "updated_through": "2026-12-03"
+  "updated_through": "2026-12-11"
 }
