@@ -481,7 +481,14 @@
       "normal_exit_date": "2026-12-14",
       "normal_exit_open": 4160.0,
       "normal_exit_trade_return_pct": 26.829,
-      "shadow_delays": {}
+      "shadow_delays": {
+        "1": {
+          "date": "2026-12-15",
+          "open": 4175.0,
+          "edge_vs_normal_exit_pct": 0.361,
+          "trade_return_pct": 27.287
+        }
+      }
     },
     {
       "code": "4733",
@@ -501,8 +508,15 @@
       "normal_exit_date": "2026-12-14",
       "normal_exit_open": 10415.0,
       "normal_exit_trade_return_pct": 24.805,
-      "shadow_delays": {}
+      "shadow_delays": {
+        "1": {
+          "date": "2026-12-15",
+          "open": 10215.0,
+          "edge_vs_normal_exit_pct": -1.92,
+          "trade_return_pct": 22.409
+        }
+      }
     }
   ],
-  "updated_through": "2026-12-14"
+  "updated_through": "2026-12-15"
 }
