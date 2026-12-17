@@ -487,6 +487,12 @@
           "open": 4175.0,
           "edge_vs_normal_exit_pct": 0.361,
           "trade_return_pct": 27.287
+        },
+        "3": {
+          "date": "2026-12-17",
+          "open": 4200.0,
+          "edge_vs_normal_exit_pct": 0.962,
+          "trade_return_pct": 28.049
         }
       }
     },
@@ -514,9 +520,15 @@
           "open": 10215.0,
           "edge_vs_normal_exit_pct": -1.92,
           "trade_return_pct": 22.409
+        },
+        "3": {
+          "date": "2026-12-17",
+          "open": 10240.0,
+          "edge_vs_normal_exit_pct": -1.68,
+          "trade_return_pct": 22.708
         }
       }
     }
   ],
-  "updated_through": "2026-12-15"
+  "updated_through": "2026-12-17"
 }
