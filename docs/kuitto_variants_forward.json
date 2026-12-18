@@ -291,12 +291,12 @@
       "entry_open": 7180.0,
       "return_5d_pct": -2.368,
       "return_10d_pct": 3.343,
-      "return_16d_pct": null,
+      "return_16d_pct": -5.292,
       "mfe_16d_pct": 3.343,
-      "mae_16d_pct": -6.407,
-      "exit_date": null,
-      "exit_price": null,
-      "exit_pnl_pct": null
+      "mae_16d_pct": -7.939,
+      "exit_date": "2026-12-18",
+      "exit_price": 6800.0,
+      "exit_pnl_pct": -5.292
     },
     {
       "strategy": "kuitto_refined_204",
@@ -318,12 +318,12 @@
       "entry_open": 1839.0,
       "return_5d_pct": 5.71,
       "return_10d_pct": 3.317,
-      "return_16d_pct": null,
+      "return_16d_pct": -2.664,
       "mfe_16d_pct": 6.797,
-      "mae_16d_pct": -3.1,
-      "exit_date": null,
-      "exit_price": null,
-      "exit_pnl_pct": null
+      "mae_16d_pct": -3.915,
+      "exit_date": "2026-12-18",
+      "exit_price": 1790.0,
+      "exit_pnl_pct": -2.664
     },
     {
       "strategy": "kuitto_refined_204",
@@ -345,12 +345,12 @@
       "entry_open": 7180.0,
       "return_5d_pct": -2.368,
       "return_10d_pct": 3.343,
-      "return_16d_pct": null,
+      "return_16d_pct": -5.292,
       "mfe_16d_pct": 3.343,
-      "mae_16d_pct": -6.407,
-      "exit_date": null,
-      "exit_price": null,
-      "exit_pnl_pct": null
+      "mae_16d_pct": -7.939,
+      "exit_date": "2026-12-18",
+      "exit_price": 6800.0,
+      "exit_pnl_pct": -5.292
     },
     {
       "strategy": "kuitto_elite_59",
@@ -407,5 +407,5 @@
       "exit_pnl_pct": null
     }
   ],
-  "updated_at": "2026-12-17"
+  "updated_at": "2026-12-18"
 }

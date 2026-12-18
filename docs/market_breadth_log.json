@@ -2180,16 +2180,32 @@
       "production_rule_count": 0,
       "current_rule_count": 0,
       "liquidity_excluded_count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "advances": 967,
+      "declines": 523,
+      "unchanged": 55,
+      "comparable": 1545,
+      "advance_pct": 62.59,
+      "decline_pct": 33.85,
+      "advance_decline_ratio": 1.849,
+      "equal_weight_mean_return_pct": 0.372,
+      "equal_weight_median_return_pct": 0.344,
+      "pre_liquidity_count": 5,
+      "production_rule_count": 4,
+      "current_rule_count": 4,
+      "liquidity_excluded_count": 1
     }
   ],
   "analysis": {
-    "n_days": 136,
-    "pearson_candidate_vs_advance_pct": 0.248,
+    "n_days": 137,
+    "pearson_candidate_vs_advance_pct": 0.253,
     "days_with_5plus_candidates": 5,
     "avg_advance_pct_on_5plus_days": 45.62,
-    "avg_advance_pct_on_under5_days": 50.06,
-    "avg_candidates_when_advance_pct_60plus": 1.78,
+    "avg_advance_pct_on_under5_days": 50.15,
+    "avg_candidates_when_advance_pct_60plus": 1.83,
     "avg_candidates_when_advance_pct_under40": 0.89
   },
-  "updated_through": "2026-12-17"
+  "updated_through": "2026-12-18"
 }
