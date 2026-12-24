@@ -232,9 +232,9 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_15d_pct": null,
-      "mfe_15d_pct": 0.856,
+      "mfe_15d_pct": 0.963,
       "mae_15d_pct": -0.802
     }
   ],
-  "updated_through": "2026-12-23"
+  "updated_through": "2026-12-24"
 }
