@@ -232,9 +232,35 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_15d_pct": null,
-      "mfe_15d_pct": 0.963,
+      "mfe_15d_pct": 2.567,
       "mae_15d_pct": -0.802
+    },
+    {
+      "strategy": "kuitto_relaxed_rsi_macd_research",
+      "rule_version": "relaxed1_rsi35_macddeep_v1_2026-09-29",
+      "code": "4776",
+      "name": "サイボウズ",
+      "signal_date": "2026-12-25",
+      "signal_close": 2493.0,
+      "ma5_prior5d_decline_pct": -3.553,
+      "ma5_vs_ma25_pct": -5.725,
+      "close_vs_ma5_pct": 0.792,
+      "bull_candle_pct": 1.341,
+      "volume_ratio": 1.216,
+      "rsi14": 37.107,
+      "macd": -110.025695,
+      "macd_signal": -111.991074,
+      "macd_pct": -4.4134,
+      "macd_cross_within3": true,
+      "entry_date": null,
+      "entry_open": null,
+      "next_open_gap_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_15d_pct": null,
+      "mfe_15d_pct": null,
+      "mae_15d_pct": null
     }
   ],
-  "updated_through": "2026-12-24"
+  "updated_through": "2026-12-25"
 }

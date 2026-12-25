@@ -1,27 +1,6 @@
 {
-  "generated_at": "2026-12-24T07:14:57",
+  "generated_at": "2026-12-25T07:17:04",
   "strategy": "gc_strong_breakout",
-  "count": 1,
-  "items": [
-    {
-      "code": "7280",
-      "close": 1153.0,
-      "open": 1125.0,
-      "ma5_today": 1120.0,
-      "ma25_today": 1115.5,
-      "signal_type": "gc_strong_breakout",
-      "signal_label": "GC強ブレイク",
-      "screening_bucket": "gc_strong_breakout",
-      "gc_sequence": 2.0,
-      "dd60_pct": -15.158,
-      "ma25_slope5_pct": 0.371,
-      "gc_gap_pct": 0.405,
-      "volume_ratio20": 1.247,
-      "bull_candle_pct": 2.489,
-      "name": "ミツバ",
-      "earnings_within_10bd": false,
-      "earnings_date": null,
-      "earnings_business_days": null
-    }
-  ]
+  "count": 0,
+  "items": []
 }
