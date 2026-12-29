@@ -201,12 +201,12 @@
       "macd_pct": -3.2512,
       "macd_cross_within3": true,
       "entry_date": "2026-11-30",
-      "entry_open": 2466.0,
-      "next_open_gap_pct": 0.407,
-      "return_5d_pct": 1.379,
-      "return_10d_pct": 3.528,
-      "return_15d_pct": 5.272,
-      "mfe_15d_pct": 6.894,
+      "entry_open": 2348.6,
+      "next_open_gap_pct": 0.41,
+      "return_5d_pct": 1.38,
+      "return_10d_pct": 3.526,
+      "return_15d_pct": 5.271,
+      "mfe_15d_pct": 6.893,
       "mae_15d_pct": -1.622
     },
     {
@@ -233,7 +233,7 @@
       "return_10d_pct": null,
       "return_15d_pct": null,
       "mfe_15d_pct": 3.048,
-      "mae_15d_pct": -0.802
+      "mae_15d_pct": -2.941
     },
     {
       "strategy": "kuitto_relaxed_rsi_macd_research",
@@ -258,9 +258,9 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_15d_pct": null,
-      "mfe_15d_pct": 0.679,
-      "mae_15d_pct": -1.198
+      "mfe_15d_pct": 0.719,
+      "mae_15d_pct": -1.437
     }
   ],
-  "updated_through": "2026-12-28"
+  "updated_through": "2026-12-29"
 }
