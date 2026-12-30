@@ -233,7 +233,7 @@
       "return_10d_pct": null,
       "return_15d_pct": null,
       "mfe_15d_pct": 3.048,
-      "mae_15d_pct": -2.941
+      "mae_15d_pct": -3.957
     },
     {
       "strategy": "kuitto_relaxed_rsi_macd_research",
@@ -258,9 +258,9 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_15d_pct": null,
-      "mfe_15d_pct": 0.719,
+      "mfe_15d_pct": 1.597,
       "mae_15d_pct": -1.437
     }
   ],
-  "updated_through": "2026-12-29"
+  "updated_through": "2026-12-30"
 }
