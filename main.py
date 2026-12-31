@@ -34,6 +34,7 @@ import winner_tiering
 import pinch_to_chance
 import selling_climax
 import crash_cycle
+import topix_bb_crash
 import kuitto_variants_forward
 import kuitto_rsi_macd_research
 import topix_kuitto_policy
@@ -168,6 +169,7 @@ def run():
     notifier.notify_kuitto_variants(kuitto_204_results, kuitto_59_results)
     notifier.notify_selling_climax(selling_sensor)
     notifier.notify_pinch_to_chance(pinch_sensor)
+    topix_bb_crash.run(price_df, target_codes, pinch_sensor)
 
     logger.info("GitHub Pages用データを出力中...")
     export_docs_prices.export_docs(
