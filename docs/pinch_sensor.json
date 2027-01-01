@@ -43,5 +43,19 @@
     "max_wait_business_days": 30,
     "label": "待機中"
   },
-  "generated_at": "2026-12-31T07:15:15"
+  "topix_bb_crash": {
+    "date": "2026-12-30",
+    "state": {
+      "entry": 3853.86,
+      "buy": "2026-11-10",
+      "age": 35
+    },
+    "eligible": 1541,
+    "below": 2,
+    "pct": 0.1298,
+    "close": 3981.45,
+    "upper": 4011.4917,
+    "events": []
+  },
+  "generated_at": "2027-01-01T07:15:49"
 }
